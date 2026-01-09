@@ -1,0 +1,413 @@
+[
+  {
+    "name": "Bánh ChocoPie Orion",
+    "type": "buyN_saveVND",
+    "value": "2:5000",  
+    "stock_limit": 50,
+    "note": "Áp dụng cho sản phẩm bất kỳ",
+    "image": "/static/promos/chocopie_buyN_saveVND.png"
+  },
+  {
+    "name": "Bánh que Pocky",
+    "type": "percent",
+    "value": "4000",
+    "stock_limit": 50,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/pocky_percent.png",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Nước ép nho Welch's 296ml",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 228,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/welch_buyX_getY.png",
+    "title": "Mua 2 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Bún gạo lứt Bích Chi",
+    "type": "percent",
+    "value": "20",
+    "stock_limit": 10,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/bichchi_percent.png",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Sữa chua uống Nutriboost",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 167,
+    "note": "Áp dụng sản phẩm cùng loại bất kỳ",
+    "image": "/static/promos/nutriboost_buyX_getY.png",
+    "title": "Mua 2 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Con Bò Cười",
+    "type": "buyN_saveVND",
+    "value": "3:10000",
+    "stock_limit": 141,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/conbocuoi_buyN_saveVND.png"
+  },
+  {
+    "name": "Miến Phú Hương",
+    "type": "buyN_saveVND",
+    "value": "2:5000",
+    "stock_limit": 218,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/mien_phuhuong_buyN_saveVND.png"
+  },
+  {
+    "name": "Rượu gạo Makgeolli Kooksoondang",
+    "type": "buyN_saveVND",
+    "value": "2:30000",
+    "stock_limit": 176,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/kooksoondang_buyN_saveVND.jpg"
+  },
+  {
+    "name": "Solite",
+    "type": "buyN_saveVND",
+    "value": "3:10000",
+    "stock_limit": 160,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/solite_buyN_saveVND.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Lee Kum Kee",
+    "type": "percent",
+    "value": "8",
+    "stock_limit": 183,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/lee-kum-kee_percent.png"
+  },
+  {
+    "name": "Pepsi",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 77,
+    "note": "Áp dụng lon 320–330ml",
+    "image": "/static/promos/pepsi_buyX_getY.jpg",
+    "title": "Mua 2 tặng 1"
+  },
+  {
+    "name": "Heineken",
+    "type": "percent",
+    "value": "10",
+    "stock_limit": 88,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/heineken_percent.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Đà Lạt Milk",
+    "type": "buyX_getY",
+    "value": "8:1",
+    "stock_limit": 60,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/dalat-milk_buyX_getY.jpg",
+    "title": "Mua 8 tặng 1"
+  },
+  {
+    "name": "Hảo Hảo",
+    "type": "buyN_saveVND",
+    "value": "2:3000",
+    "stock_limit": 153,
+    "note": "Áp dụng theo gói hoặc thùng",
+    "image": "/static/promos/hao-hao_buyN_saveVND.png"
+  },
+  {
+    "name": "Probi",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 217,
+    "note": "Áp dụng một số dung tích/định lượng phổ biến",
+    "image": "/static/promos/probi_buyX_getY.jpg",
+    "title": "Mua 2 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Doublemint",
+    "type": "buyN_saveVND",
+    "value": "2:5000",
+    "stock_limit": 148,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/doublemint_buyN_saveVND.webp"
+  },
+  {
+    "name": "Omachi",
+    "type": "percent",
+    "value": "8",
+    "stock_limit": 89,
+    "note": "Áp dụng theo gói hoặc thùng",
+    "image": "/static/promos/omachi_percent.jpg"
+  },
+  {
+    "name": "Simply",
+    "type": "percent",
+    "value": "15",
+    "stock_limit": 183,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/simply_percent.png",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "7UP",
+    "type": "buyX_getY",
+    "value": "1:1",
+    "stock_limit": 147,
+    "note": "Áp dụng lon 320–330ml",
+    "image": "/static/promos/7up_buyX_getY.png",
+    "title": "Mua 1 tặng 1"
+  },
+  {
+    "name": "Pringles",
+    "type": "percent",
+    "value": "10",
+    "stock_limit": 192,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/pringles_percent.webp",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Dh Foods",
+    "type": "percent",
+    "value": "10",
+    "stock_limit": 20,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/dh-foods_buyN_saveVND.jpg"
+  },
+  {
+    "name": "Ottogi",
+    "type": "buyX_getY",
+    "value": "3:1",
+    "stock_limit": 224,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/ottogi_buyX_getY.jpg",
+    "title": "Mua 3 tặng 1"
+  },
+  {
+    "name": "Monster",
+    "type": "percent",
+    "value": "15",
+    "stock_limit": 192,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/monster_percent.png",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Bánh quế Kinh Đô",
+    "type": "buyX_getY",
+    "value": "3:1",
+    "stock_limit": 117,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/kinh-o_buyX_getY.jpg",
+    "title": "Mua 3 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Wall's",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 222,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/walls_buyX_getY.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "3 Miền",
+    "type": "buyX_getY",
+    "value": "4:1",
+    "stock_limit": 162,
+    "note": "Áp dụng theo gói hoặc thùng",
+    "image": "/static/promos/3-mien_buyX_getY.jpg",
+    "title": "Mua 2 tặng 1"
+  },
+  {
+    "name": "Sa tế tôm Trung Thành",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 192,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/trung-thanh_buyX_getY.jpg",
+    "title": "Mua 2 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Bánh bông lan Hura",
+    "type": "buyN_saveVND",
+    "value": "2:3000",
+    "stock_limit": 67,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/hura_buyN_saveVND.jpg"
+  },
+  {
+    "name": "Oishi",
+    "type": "percent",
+    "value": "12",
+    "stock_limit": 109,
+    "note": "Áp dụng cho một số quy cách đóng gói",
+    "image": "/static/promos/oishi_percent.jpg"
+  },
+  {
+    "name": "Long Hải",
+    "type": "percent",
+    "value": "15",
+    "stock_limit": 245,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/long-hai_percent.png"
+  },
+  {
+    "name": "Red Bull",
+    "type": "percent",
+    "value": "10",
+    "stock_limit": 116,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/red-bull_percent.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Toblerone",
+    "type": "percent",
+    "value": "10",
+    "stock_limit": 146,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/toblerone_percent.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Phô mai que CP",
+    "type": "buyN_saveVND",
+    "value": "3:10000",
+    "stock_limit": 60,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/cp_buyN_saveVND.webp",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Aji-ngon",
+    "type": "buyN_saveVND",
+    "value": "2:5000",
+    "stock_limit": 224,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/aji-ngon_buyN_saveVND.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Trà xanh Không Độ",
+    "type": "buyN_saveVND",
+    "value": "2:3000",
+    "stock_limit": 159,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/khong-o_buyN_saveV.jpg"
+  },
+  {
+    "name": "Hạt điều rang muối Tân Tân",
+    "type": "buyX_getY",
+    "value": "5:1",
+    "stock_limit": 105,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/tan-tan_buyX_getY.png",
+    "title": "Mua 5 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "SG Food",
+    "type": "buyN_saveVND",
+    "value": "2:5000",
+    "stock_limit": 82,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/sg-food_buyN_saveVND.webp"
+  },
+  {
+    "name": "Nước yến Sanest Khánh Hòa",
+    "type": "buyN_saveVND",
+    "value": "2:5000",
+    "stock_limit": 178,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/sanest_buyN_saveVND.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Hủ tiếu Nam Vang Vifon",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 103,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/vifon_buyX_getY.jpg",
+    "title": "Mua 2 tặng 1"
+  },
+  {
+    "name": "Trà Cozy sen túi lọc",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 211,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/cozy_buyX_getY.webp",
+    "title": "Mua 2 tặng 1"
+  },
+  {
+    "name": "i-on Life",
+    "type": "buyN_saveVND",
+    "value": "2:3000",
+    "stock_limit": 216,
+    "note": "Áp dụng cho sản phẩm cùng loại",
+    "image": "/static/promos/i-on-life_buyN_saveVND.jpg"
+  },
+  {
+    "name": "Trà sữa Kirin Gogo no Kocha",
+    "type": "percent",
+    "value": "12",
+    "stock_limit": 99,
+    "note": "Áp dụng cho một số SKU trong danh mục",
+    "image": "/static/promos/kirin_percent.jpg",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Vinamilk",
+    "type": "buyX_getY",
+    "value": "1:1",
+    "stock_limit": 93,
+    "note": "Áp dụng một số dung tích/định lượng phổ biến",
+    "image": "/static/promos/vinamilk_buyX_getY.jpg",
+    "title": "Mua 1 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  },
+  {
+    "name": "Coca-Cola",
+    "type": "buyX_getY",
+    "value": "2:1",
+    "stock_limit": 150,
+    "note": "Coca cola mua 2 tặng 1 áp dụng cho sản phẩm bất kỳ",
+    "image": "/static/promos/coca_mua2_tang1.png",
+    "title": "Mua 2 tặng 1",
+    "start_date": "2025-10-01",
+    "end_date": "2025-12-31"
+  }
+]

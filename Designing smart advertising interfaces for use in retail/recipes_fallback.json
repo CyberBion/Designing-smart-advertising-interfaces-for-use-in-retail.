@@ -1,0 +1,1878 @@
+{
+  "ga chien bo toi": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "ga chien nuoc mam": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "ga kho gung": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ga kho sa ot": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ga hap la chanh": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, ướp nhẹ muối/tiêu/gừng hành.",
+      "Đun sôi nước, đặt xửng hấp.",
+      "Hấp lửa vừa đến khi chín.",
+      "Pha nước chấm (nước mắm gừng/chanh tỏi).",
+      "Dùng nóng."
+    ]
+  },
+  "ga rang muoi": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "ga nuong mat ong": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, khía nhẹ nếu cần.",
+      "Ướp gia vị (muối, tiêu, nước mắm, mật ong/sả ớt tùy món) 30–60 phút.",
+      "Nướng lò/airfryer/than đến chín vàng, trở mặt cho đều.",
+      "Phết sốt trong quá trình nướng để thơm.",
+      "Dọn ra đĩa, ăn kèm rau và chấm."
+    ]
+  },
+  "ga xao sa ot": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "ga xao rau cu": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "ga nau la giang": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "thit kho tau": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "thit kho tieu": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "thit kho sa": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "thit kho trung cut": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "thit rim man ngot": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "suon xao chua ngot": {
+    "ingredients": [
+      "Sườn non 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "suon kho nuoc dua": {
+    "ingredients": [
+      "Sườn non 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "suon nuong mat ong": {
+    "ingredients": [
+      "Sườn non 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, khía nhẹ nếu cần.",
+      "Ướp gia vị (muối, tiêu, nước mắm, mật ong/sả ớt tùy món) 30–60 phút.",
+      "Nướng lò/airfryer/than đến chín vàng, trở mặt cho đều.",
+      "Phết sốt trong quá trình nướng để thơm.",
+      "Dọn ra đĩa, ăn kèm rau và chấm."
+    ]
+  },
+  "ba chi rang chay canh": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "thit luoc cham mam nem": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "ca kho to": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ca kho nghe": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ca chien gion": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "ca chien sot ca": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "ca hap gung hanh": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, ướp nhẹ muối/tiêu/gừng hành.",
+      "Đun sôi nước, đặt xửng hấp.",
+      "Hấp lửa vừa đến khi chín.",
+      "Pha nước chấm (nước mắm gừng/chanh tỏi).",
+      "Dùng nóng."
+    ]
+  },
+  "ca nuong giay bac": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, khía nhẹ nếu cần.",
+      "Ướp gia vị (muối, tiêu, nước mắm, mật ong/sả ớt tùy món) 30–60 phút.",
+      "Nướng lò/airfryer/than đến chín vàng, trở mặt cho đều.",
+      "Phết sốt trong quá trình nướng để thơm.",
+      "Dọn ra đĩa, ăn kèm rau và chấm."
+    ]
+  },
+  "ca basa kho thom": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ca bong kho tieu": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "ca thu sot ca": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "ca loc kho to": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "tom rang thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "tom rim man ngot": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "tom hap sa": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, ướp nhẹ muối/tiêu/gừng hành.",
+      "Đun sôi nước, đặt xửng hấp.",
+      "Hấp lửa vừa đến khi chín.",
+      "Pha nước chấm (nước mắm gừng/chanh tỏi).",
+      "Dùng nóng."
+    ]
+  },
+  "tom chien xu": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "tom sot me": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "muc xao sa te": {
+    "ingredients": [
+      "Mực 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "muc chien nuoc mam": {
+    "ingredients": [
+      "Mực 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "muc hap gung": {
+    "ingredients": [
+      "Mực 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, ướp nhẹ muối/tiêu/gừng hành.",
+      "Đun sôi nước, đặt xửng hấp.",
+      "Hấp lửa vừa đến khi chín.",
+      "Pha nước chấm (nước mắm gừng/chanh tỏi).",
+      "Dùng nóng."
+    ]
+  },
+  "muc xao dua": {
+    "ingredients": [
+      "Mực 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "muc xao can tay": {
+    "ingredients": [
+      "Mực 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "trung chien hanh": {
+    "ingredients": [
+      "Trứng gà 3–4 quả",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "trung chien thit bam": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "trung kho thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và để ráo.",
+      "Ướp với nước mắm, tiêu, chút đường, hành tỏi 15–30 phút.",
+      "Phi thơm hành tỏi, cho nguyên liệu vào đảo săn.",
+      "Thêm nước (hoặc nước dừa) xâm xấp, kho lửa nhỏ đến khi sệt.",
+      "Nêm nếm lại, rắc hành ngò và dùng với cơm nóng."
+    ]
+  },
+  "trung hap": {
+    "ingredients": [
+      "Trứng gà 3–4 quả",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, ướp nhẹ muối/tiêu/gừng hành.",
+      "Đun sôi nước, đặt xửng hấp.",
+      "Hấp lửa vừa đến khi chín.",
+      "Pha nước chấm (nước mắm gừng/chanh tỏi).",
+      "Dùng nóng."
+    ]
+  },
+  "trung uc thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "canh chua ca": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh chua tom": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh chua suon": {
+    "ingredients": [
+      "Sườn non 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh bi o nau tom": {
+    "ingredients": [
+      "Tôm 400g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh rau ngot thit bam": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh cai nau thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh kho qua nhoi thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh muop nau lac": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh nam dau hu": {
+    "ingredients": [
+      "Đậu hũ 3 bìa",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "canh cua mong toi": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau/củ theo món",
+      "Hành ngò"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: rau rửa sạch; thịt/cá/tôm làm sạch.",
+      "Nấu nước: phi hành, cho nguyên liệu tạo ngọt vào nấu sôi.",
+      "Cho rau/củ theo thứ tự lâu chín trước, nhanh chín sau.",
+      "Nêm nếm vừa ăn.",
+      "Rắc hành ngò và dùng nóng."
+    ]
+  },
+  "pho bo": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "pho ga": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "bun bo hue": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "bun rieu cua": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "bun cha ha noi": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "hu tieu nam vang": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "mien ga": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "chao ga": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "chao suon": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "chao ca": {
+    "ingredients": [
+      "Sợi (phở/bún/hủ tiếu/miến) hoặc gạo (cháo)",
+      "Topping (thịt/cá/tôm/gà… tùy món)",
+      "Hành, gừng, rau thơm",
+      "Gia vị: muối, đường, nước mắm, tiêu",
+      "Tương/sa tế/chanh (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu; nướng gừng/hành nếu cần tạo mùi.",
+      "Nấu nước dùng: hầm/luộc lấy nước, vớt bọt cho trong, nêm nếm vừa.",
+      "Chần sợi (hoặc nấu cháo) cho đạt độ mềm mong muốn.",
+      "Cho sợi/cháo ra tô, xếp topping, chan nước dùng.",
+      "Thưởng thức kèm rau thơm, chanh, ớt, tương/sa tế."
+    ]
+  },
+  "com tam suon bi cha": {
+    "ingredients": [
+      "Sườn non 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "com ga xoi mo": {
+    "ingredients": [
+      "Gà 500g–700g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "com chien duong chau": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "com chien hai san": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "com rang dua bo": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Hành tím",
+      "Tỏi",
+      "Nước dừa/nước màu (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "banh xeo": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "banh khot": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "banh cuon": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "banh beo": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "banh bot loc": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "goi cuon": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "nem ran": {
+    "ingredients": [
+      "Bánh tráng cuốn",
+      "Thịt heo xay 300g",
+      "Miến 50g",
+      "Mộc nhĩ/nấm hương",
+      "Cà rốt/hành",
+      "Gia vị"
+    ],
+    "steps": [
+      "Ngâm miến, nấm; băm nhỏ. Trộn nhân và nêm gia vị.",
+      "Cuốn vừa tay.",
+      "Chiên lửa vừa đến vàng giòn (có thể chiên 2 lần).",
+      "Pha nước chấm chua ngọt.",
+      "Dùng kèm rau sống."
+    ]
+  },
+  "cha gio": {
+    "ingredients": [
+      "Bánh tráng cuốn",
+      "Thịt heo xay 300g",
+      "Miến 50g",
+      "Mộc nhĩ/nấm hương",
+      "Cà rốt/hành",
+      "Gia vị"
+    ],
+    "steps": [
+      "Ngâm miến, nấm; băm nhỏ. Trộn nhân và nêm gia vị.",
+      "Cuốn vừa tay.",
+      "Chiên lửa vừa đến vàng giòn (có thể chiên 2 lần).",
+      "Pha nước chấm chua ngọt.",
+      "Dùng kèm rau sống."
+    ]
+  },
+  "nem nuong": {
+    "ingredients": [
+      "Bánh tráng cuốn",
+      "Thịt heo xay 300g",
+      "Miến 50g",
+      "Mộc nhĩ/nấm hương",
+      "Cà rốt/hành",
+      "Gia vị"
+    ],
+    "steps": [
+      "Ngâm miến, nấm; băm nhỏ. Trộn nhân và nêm gia vị.",
+      "Cuốn vừa tay.",
+      "Chiên lửa vừa đến vàng giòn (có thể chiên 2 lần).",
+      "Pha nước chấm chua ngọt.",
+      "Dùng kèm rau sống."
+    ]
+  },
+  "cha ca la vong": {
+    "ingredients": [
+      "Cá 1 con (~700g) hoặc phi lê 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "dau hu sot ca": {
+    "ingredients": [
+      "Đậu hũ 3 bìa",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "dau hu chien sa ot": {
+    "ingredients": [
+      "Đậu hũ 3 bìa",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, thấm khô để chiên giòn.",
+      "Ướp gia vị cơ bản 15–20 phút.",
+      "Làm nóng dầu, chiên lửa vừa đến vàng giòn; vớt ra để ráo.",
+      "Nếu có sốt: pha sốt theo món rồi áo nhanh.",
+      "Dùng nóng kèm rau và nước chấm."
+    ]
+  },
+  "dau hu nhoi thit sot ca": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, rửa sạch và cắt vừa ăn.",
+      "Ướp gia vị cơ bản 10–20 phút (tùy món).",
+      "Chế biến theo phương pháp phù hợp.",
+      "Nêm nếm lại cho vừa khẩu vị.",
+      "Hoàn thiện và trình bày."
+    ]
+  },
+  "rau muong xao toi": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "cai thia xao nam": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "bap cai xao": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "su su xao toi": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "dau que xao thit": {
+    "ingredients": [
+      "Thịt heo (ba chỉ/nạc vai) 500g",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "ca tim nuong mo hanh": {
+    "ingredients": [
+      "Nguyên liệu chính 500g (thịt/cá/rau tùy món)",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Gừng/sả (tùy món)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu, khía nhẹ nếu cần.",
+      "Ướp gia vị (muối, tiêu, nước mắm, mật ong/sả ớt tùy món) 30–60 phút.",
+      "Nướng lò/airfryer/than đến chín vàng, trở mặt cho đều.",
+      "Phết sốt trong quá trình nướng để thơm.",
+      "Dọn ra đĩa, ăn kèm rau và chấm."
+    ]
+  },
+  "kho qua xao trung": {
+    "ingredients": [
+      "Trứng gà 3–4 quả",
+      "Muối, tiêu",
+      "Hành tím/tỏi",
+      "Dầu ăn",
+      "Nước mắm",
+      "Đường",
+      "Hạt nêm (tùy chọn)",
+      "Rau củ theo món",
+      "Hành lá (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu: thái miếng vừa ăn; rau để ráo.",
+      "Phi thơm tỏi/hành, cho nguyên liệu chính vào xào săn.",
+      "Cho rau củ vào xào nhanh lửa lớn, nêm nếm vừa.",
+      "Xào đến chín tới, giữ độ giòn.",
+      "Rắc tiêu/hành lá và dùng nóng."
+    ]
+  },
+  "nom ga xe phay": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "goi u u bo kho": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "goi xoai tom kho": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "goi ngo sen tom thit": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "goi tai heo": {
+    "ingredients": [
+      "Rau củ làm gỏi (đu đủ/xoài/ngó sen…)",
+      "Tôm/thịt/gà (tùy món)",
+      "Rau thơm",
+      "Đậu phộng rang",
+      "Nước mắm chua ngọt"
+    ],
+    "steps": [
+      "Sơ chế rau củ: bào sợi, ngâm đá cho giòn, để ráo.",
+      "Luộc/tẩm chín phần tôm/thịt/gà; thái/xé vừa ăn.",
+      "Pha nước mắm chua ngọt (nước mắm + đường + chanh + tỏi ớt).",
+      "Trộn tất cả, rưới nước trộn, đảo đều.",
+      "Rắc đậu phộng/hành phi và dùng."
+    ]
+  },
+  "che dau xanh": {
+    "ingredients": [
+      "Nguyên liệu chính (đậu/nếp/bưởi… tùy món)",
+      "Đường",
+      "Nước cốt dừa (tùy chọn)",
+      "Muối nhúm nhỏ",
+      "Lá dứa (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu (ngâm đậu, nấu nếp, bào vỏ bưởi… tùy món).",
+      "Nấu phần nguyên liệu chính đến chín/mềm.",
+      "Nấu nước đường, cho nguyên liệu vào, nêm ngọt vừa.",
+      "Hoàn thiện với nước cốt dừa hoặc bột năng tạo sánh (tùy món).",
+      "Dùng nóng hoặc lạnh."
+    ]
+  },
+  "che buoi": {
+    "ingredients": [
+      "Nguyên liệu chính (đậu/nếp/bưởi… tùy món)",
+      "Đường",
+      "Nước cốt dừa (tùy chọn)",
+      "Muối nhúm nhỏ",
+      "Lá dứa (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu (ngâm đậu, nấu nếp, bào vỏ bưởi… tùy món).",
+      "Nấu phần nguyên liệu chính đến chín/mềm.",
+      "Nấu nước đường, cho nguyên liệu vào, nêm ngọt vừa.",
+      "Hoàn thiện với nước cốt dừa hoặc bột năng tạo sánh (tùy món).",
+      "Dùng nóng hoặc lạnh."
+    ]
+  },
+  "che troi nuoc": {
+    "ingredients": [
+      "Nguyên liệu chính (đậu/nếp/bưởi… tùy món)",
+      "Đường",
+      "Nước cốt dừa (tùy chọn)",
+      "Muối nhúm nhỏ",
+      "Lá dứa (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu (ngâm đậu, nấu nếp, bào vỏ bưởi… tùy món).",
+      "Nấu phần nguyên liệu chính đến chín/mềm.",
+      "Nấu nước đường, cho nguyên liệu vào, nêm ngọt vừa.",
+      "Hoàn thiện với nước cốt dừa hoặc bột năng tạo sánh (tùy món).",
+      "Dùng nóng hoặc lạnh."
+    ]
+  },
+  "sua chua nep cam": {
+    "ingredients": [
+      "Nguyên liệu chính (đậu/nếp/bưởi… tùy món)",
+      "Đường",
+      "Nước cốt dừa (tùy chọn)",
+      "Muối nhúm nhỏ",
+      "Lá dứa (tùy chọn)"
+    ],
+    "steps": [
+      "Sơ chế nguyên liệu (ngâm đậu, nấu nếp, bào vỏ bưởi… tùy món).",
+      "Nấu phần nguyên liệu chính đến chín/mềm.",
+      "Nấu nước đường, cho nguyên liệu vào, nêm ngọt vừa.",
+      "Hoàn thiện với nước cốt dừa hoặc bột năng tạo sánh (tùy món).",
+      "Dùng nóng hoặc lạnh."
+    ]
+  },
+  "banh flan": {
+    "ingredients": [
+      "Trứng gà 4–5 quả",
+      "Sữa tươi 500ml",
+      "Sữa đặc 150–200ml",
+      "Đường làm caramel 80g",
+      "Vani (tùy chọn)"
+    ],
+    "steps": [
+      "Nấu caramel đến vàng cánh gián, tráng khuôn.",
+      "Khuấy trứng nhẹ tay; làm ấm sữa tươi + sữa đặc rồi trộn chung.",
+      "Lọc qua rây, rót vào khuôn.",
+      "Hấp cách thủy lửa nhỏ 25–35 phút.",
+      "Để nguội, làm lạnh rồi dùng."
+    ]
+  }
+}
